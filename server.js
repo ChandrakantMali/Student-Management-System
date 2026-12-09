@@ -119,3 +119,5 @@ if (require.main === module) {
         console.log(`Server running at http://localhost:${PORT}`);
     });
 }
+
+module.exports = app;
