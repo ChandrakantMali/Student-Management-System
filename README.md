@@ -3,7 +3,7 @@
 
 A simple Student Management System built using HTML, CSS, JavaScript, Node.js, and Express.js.
 
-**Live Demo:** https://your-link.vercel.app
+[**Live Demo:** https://your-link.vercel.app](https://student-management-system-weld-seven.vercel.app/)
 
 [Student Management System](screenshot.png)
 
