@@ -5,6 +5,8 @@ A simple Student Management System built using HTML, CSS, JavaScript, Node.js, a
 
 **Live Demo:** https://your-link.vercel.app
 
+[Student Management System](screenshot.png)
+
 ## Features
 
 - Add new students
